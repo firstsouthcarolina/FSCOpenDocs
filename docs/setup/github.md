@@ -27,7 +27,14 @@ Even if you use visual tools later, you must install the core Git engine so your
 
 === "Linux"
     Run the install command for your package manager:
-    `sudo apt install git` (Ubuntu/Debian) or `sudo pacman -S git` (Arch).
+
+    | Distribution                                                                                                                                 | Command                 |
+    |----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
+    | [Ubuntu](https://ubuntu.com/) / [Mint](https://linuxmint.com/) / [Debian](https://www.debian.org/) / [Zorin OS](https://zorin.com/)          | `sudo apt install git`  |
+    | [Arch](https://archlinux.org/) / [Manjaro](https://manjaro.org/) / [CachyOS](https://cachyos.org/) / [EndeavourOS](https://endeavouros.com/) | `sudo pacman -S git`    |
+    | [Alpine](https://alpinelinux.org/)                                                                                                           | `doas apk add git`      |
+    | [Fedora](https://fedoraproject.org/)                                                                                                         | `sudo dnf install git`  |
+    | [Void](https://voidlinux.org/)                                                                                                               | `sudo xbps-install git` |
 
 ---
 
